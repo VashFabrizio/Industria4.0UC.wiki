@@ -4,13 +4,13 @@ Organization on Proyect to Event "Industry 4.0"
 
 Team Work & Rol
 
-Cóndor → QR(Api-Android) Lista de participantes
-Gino → Agenda (porción estática) (posible, página web)
-Janice → Participantes (Dinámica)
-Efraín → Documentos (Dinámica) 
-Paul → Mapas (Estático) – (Api - Google)
-Ronald → Ponentes (Estático)
-Fabrizio → Notificación (Dinámica) 
+* Cóndor → QR(Api-Android) Lista de participantes
+* Gino → Agenda (porción estática) (posible, página web)
+* Janice → Participantes (Dinámica)
+* Efraín → Documentos (Dinámica) 
+* Paul → Mapas (Estático) – (Api - Google)
+* Ronald → Ponentes (Estático)
+* Fabrizio → Notificación (Dinámica) 
 
 Notas:
 Login, Autentificación, Por correo
